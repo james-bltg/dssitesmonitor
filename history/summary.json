@@ -12,8 +12,8 @@
     "uptimeYear": "98.98%",
     "time": 3678,
     "timeDay": 3411,
-    "timeWeek": 3551,
-    "timeMonth": 3140,
+    "timeWeek": 3683,
+    "timeMonth": 3121,
     "timeYear": 3678,
     "dailyMinutesDown": {
       "2026-06-20": 119,
@@ -36,22 +36,23 @@
     "url": "https://www.ilovegrow.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.ilovegrow.com.ico",
     "slug": "i-love-grow",
-    "status": "up",
+    "status": "down",
     "uptime": "99.89%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "99.89%",
     "time": 564,
     "timeDay": 586,
-    "timeWeek": 519,
-    "timeMonth": 536,
+    "timeWeek": 504,
+    "timeMonth": 534,
     "timeYear": 564,
     "dailyMinutesDown": {
       "2026-06-26": 99,
       "2026-07-05": 72,
       "2026-09-04": 134,
-      "2026-10-06": 15
+      "2026-10-06": 15,
+      "2026-12-20": 5
     }
   },
   {
@@ -67,8 +68,8 @@
     "uptimeYear": "99.82%",
     "time": 908,
     "timeDay": 706,
-    "timeWeek": 838,
-    "timeMonth": 863,
+    "timeWeek": 861,
+    "timeMonth": 859,
     "timeYear": 908,
     "dailyMinutesDown": {
       "2026-08-18": 104,
@@ -88,8 +89,8 @@
     "uptimeYear": "99.66%",
     "time": 2501,
     "timeDay": 989,
-    "timeWeek": 1084,
-    "timeMonth": 1295,
+    "timeWeek": 1101,
+    "timeMonth": 1297,
     "timeYear": 2501,
     "dailyMinutesDown": {
       "2026-08-17": 27,
@@ -104,21 +105,22 @@
     "url": "https://aishengming.org",
     "icon": "https://icons.duckduckgo.com/ip3/aishengming.org.ico",
     "slug": "ai-sheng-ming",
-    "status": "up",
+    "status": "down",
     "uptime": "99.90%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.90%",
     "time": 1090,
     "timeDay": 1050,
-    "timeWeek": 963,
+    "timeWeek": 951,
     "timeMonth": 993,
     "timeYear": 1090,
     "dailyMinutesDown": {
       "2026-06-26": 94,
       "2026-07-05": 68,
-      "2026-09-04": 129
+      "2026-09-04": 129,
+      "2026-12-20": 0
     }
   },
   {
@@ -134,7 +136,7 @@
     "uptimeYear": "100.00%",
     "time": 469,
     "timeDay": 160,
-    "timeWeek": 151,
+    "timeWeek": 140,
     "timeMonth": 180,
     "timeYear": 469,
     "dailyMinutesDown": {}
@@ -152,8 +154,8 @@
     "uptimeYear": "100.00%",
     "time": 706,
     "timeDay": 215,
-    "timeWeek": 181,
-    "timeMonth": 245,
+    "timeWeek": 182,
+    "timeMonth": 241,
     "timeYear": 706,
     "dailyMinutesDown": {}
   }
